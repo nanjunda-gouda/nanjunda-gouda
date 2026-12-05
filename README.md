@@ -1,4 +1,4 @@
-##Hi, I'm Nanjunda Gouda
+Hi, I'm Nanjunda Gouda
 # 💫 About Me:
 I'm currently a studying in college <br>I'm currently learning Java and Data Structure and Applications
 
